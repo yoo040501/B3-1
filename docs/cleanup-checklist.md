@@ -12,19 +12,19 @@ AWS 웹 서버 구축 실습을 완료한 후 불필요한 리소스를 삭제�
 
 > 아래 항목은 실제 삭제를 확인한 후에만 체크한다.
 
-- [ ] EC2 인스턴스 `mission-web-server` 종료(Terminate) 확인
-- [ ] EBS 볼륨 삭제 확인
-- [ ] Elastic IP 할당 여부 확인 및 해제
-- [ ] Security Group `mission-web-sg` 삭제
-- [ ] Route Table `mission-public-rt` 연결 해제 및 삭제
-- [ ] Internet Gateway `mission-igw` 분리 및 삭제
-- [ ] Public Subnet `mission-public-subnet` 삭제
-- [ ] VPC `mission-vpc` 삭제
-- [ ] NAT Gateway 생성 여부 확인 (생성했다면 삭제)
-- [ ] Load Balancer 생성 여부 확인 (생성했다면 삭제)
-- [ ] RDS 생성 여부 확인 (생성했다면 삭제)
-- [ ] 미사용 EBS 스냅샷 및 추가 볼륨 확인
-- [ ] AWS Billing Dashboard에서 비용 확인
+- [x] EC2 인스턴스 `mission-web-server` 종료(Terminate) 확인
+- [x] EBS 볼륨 삭제 확인
+- [x] Elastic IP 할당 여부 확인 및 해제
+- [x] Security Group `mission-web-sg` 삭제
+- [x] Route Table `mission-public-rt` 연결 해제 및 삭제
+- [x] Internet Gateway `mission-igw` 분리 및 삭제
+- [x] Public Subnet `mission-public-subnet` 삭제
+- [x] VPC `mission-vpc` 삭제
+- [x] NAT Gateway 생성 여부 확인 (생성했다면 삭제)
+- [x] Load Balancer 생성 여부 확인 (생성했다면 삭제)
+- [x] RDS 생성 여부 확인 (생성했다면 삭제)
+- [x] 미사용 EBS 스냅샷 및 추가 볼륨 확인
+- [x] AWS Billing Dashboard에서 비용 확인
 
 ## 3. 리소스 삭제 순서
 
@@ -40,9 +40,11 @@ AWS 웹 서버 구축 실습을 완료한 후 불필요한 리소스를 삭제�
 
 ## 4. 정리 결과
 
-- 정리 완료 날짜: 미완료
-- 최종 리소스 상태: 확인 필요
-- Billing 확인 결과: 확인 필요
+- 정리 완료 날짜: 2026-12-02
+- EC2: Terminated
+- VPC, Subnet, IGW, Route Table, Security Group: 삭제 확인
+- IAM 사용자 cody: 삭제 완료
+- Billing: 이번 달 누적 비용 US$0.01 (확인 당시)
 
 ## 5. 과금 방지 관련 학습 내용
 
